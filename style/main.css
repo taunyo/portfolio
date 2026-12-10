@@ -1,0 +1,28 @@
+:root {
+    /* Light theme */
+    --bg: #f5f7fa;
+    --surface: #ffffff;
+    --text: #1c2430;
+    --text-muted: #566273;
+    --border: #d9dfe7;
+    --accent: #1b5e91;
+    --accent-text: #ffffff;
+
+    --font: system-ui, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    --width: 70rem;
+    --radius: 0.5rem;
+    --header-height: 3.5rem;
+
+    color-scheme: light dark;
+}
+
+/* Dark theme */
+:root[data-theme="dark"] {
+    --bg: #12171f;
+    --surface: #1a212c;
+    --text: #e6ebf2;
+    --text-muted: #9aa6b6;
+    --border: #2b3544;
+    --accent: #6db3e8;
+    --accent-text: #0e1620;
+}
