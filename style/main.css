@@ -102,3 +102,15 @@ header {
     border-radius: var(--radius);
     padding: 0.25rem 0.5rem;
 }
+
+.section {
+    width: min(100% - 2rem, var(--width));
+    margin-inline: auto;
+    padding-block: 4rem;
+    scroll-margin-top: var(--header-height);
+}
+
+.section_title {
+    font-size: 1.75rem;
+    margin-bottom: 2rem;
+}
