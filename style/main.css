@@ -47,9 +47,21 @@ h1, h2, h3 {
 
 p {
     margin: 0 0 1rem;
-    max-width: 65ch; /* évite les lignes trop longues, plus lisible */
+    max-width: 65ch;
 }
 
 a {
     color: var(--accent);
+}
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    min-height: var(--header-height);
+    background: var(--bg);
 }
