@@ -65,3 +65,27 @@ header {
     min-height: var(--header-height);
     background: var(--bg);
 }
+
+#section_links {
+    display: flex;
+    gap: 1.5rem;
+}
+
+.nav_links {
+    color: var(--text);
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.nav_links:hover {
+    color: var(--accent);
+    text-decoration: underline;
+    text-underline-offset: 0.3em;
+}
+
+#header_controls {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 0.9rem;
+}
