@@ -252,3 +252,21 @@ footer {
 footer p {
     margin: 0 auto;
 }
+
+/* Responsive part for smartphone use*/
+@media screen and (max-width: 600px) {
+    header {
+        display: none;
+    }
+    h2 {
+        text-align: center;
+    }
+    .contact_links {
+        align-items: center;
+        justify-content: center;
+    }
+    .localisation {
+        text-align: center;
+        padding-top: 1rem;
+    }
+}
